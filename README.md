@@ -1,60 +1,39 @@
 <p align="center">
-  <img src="./assets/berke-banner.svg" alt="Thoughtful code. Useful software. An introduction to Berke's work in software engineering." width="100%" />
+  <img src="./assets/berke-banner.svg" alt="Berke — Full-stack developer. Web applications, mobile, and backend systems." width="100%" />
 </p>
 
-<h1 align="center">Hey, I'm Berke.</h1>
+I build web and mobile applications, from the interface and API to the database. My projects focus on education, business operations, and tools that simplify everyday workflows.
 
-<p align="center">
-  <strong>Full-stack developer</strong> · Web, mobile & systems engineering<br />
-  I build software that makes everyday work simpler, clearer, and more reliable.
-</p>
+[**View my portfolio**](https://github.com/syberke/BERKE_PORTOFOLIO) · [Explore my repositories](https://github.com/syberke?tab=repositories)
 
-<p align="center">
-  <a href="https://github.com/syberke/BERKE_PORTOFOLIO"><strong>Explore my portfolio ↗</strong></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://github.com/syberke?tab=repositories">Browse repositories ↗</a>
-</p>
+## Selected projects
 
----
-
-### The kind of work I do
-
-I like projects where the interface, the API, and the data model have to work together. Most of my work sits between **full-stack application development**, **role-based systems**, and **practical tools** for education and operations.
-
-Right now, I'm exploring better approaches to **secure APIs, event-driven workflows, real-time applications, and developer experience**. I care about understandable code as much as the finished product.
-
-### Selected work
-
-| Project | What it solves | Stack / focus |
-| :--- | :--- | :--- |
-| **[IQRA](https://github.com/syberke/iqra)** | School monitoring and Qur'an memorization tracking for different user roles. | React · Laravel · MySQL |
-| **[Hotel Management](https://github.com/syberke/hotel-management)** | Hotel operations, including rooms, guests, reservations, and payment workflows. | Next.js · Prisma · PostgreSQL |
-| **[Bansos](https://github.com/syberke/bansos)** | Social assistance data management and distribution records. | Laravel · MySQL |
-| **[Berke Portfolio](https://github.com/syberke/BERKE_PORTOFOLIO)** | A project-led portfolio with responsive layouts and accessible interaction patterns. | Next.js · React |
-
-<sub>These are selected public repositories. Other work is in private or ongoing projects and is intentionally not linked here.</sub>
-
-### Tools I work with
-
-| Area | Technologies |
+| Project | What it does |
 | :--- | :--- |
-| **Frontend** | TypeScript, JavaScript, React, Next.js, Vue, Tailwind CSS |
-| **Backend & APIs** | C#, ASP.NET Core, PHP, Laravel, Node.js, REST APIs |
-| **Data** | PostgreSQL, MySQL, Prisma, Entity Framework Core |
-| **Mobile** | React Native, Flutter |
-| **Workflow** | Git, GitHub Actions, Docker, Postman |
+| **[Hotel Management](https://github.com/syberke/hotel-management)** | Manages guests, rooms, bookings, orders, and payments in one application. <br /> `Next.js` `Prisma` `PostgreSQL` |
+| **[IQRA](https://github.com/syberke/iqra)** | School monitoring and Qur’an memorization tools for teachers, students, and parents. <br /> `React Native` `Expo` `Supabase` |
+| **[EkspedisiOnline](https://github.com/syberke/EkspedisiOnline)** | Logistics backend with shipment tracking, customer and staff authentication, and payment records. <br /> `Laravel` `PHP` `REST API` |
+| **[Bansos](https://github.com/syberke/bansos)** | Social assistance management and distribution records. |
+| **[Berke Portfolio](https://github.com/syberke/BERKE_PORTOFOLIO)** | Interactive portfolio with responsive design, project filtering, and motion. <br /> `Next.js` `React` `GSAP` |
 
-I choose tools based on the problem rather than trying to fit every project into one stack.
+## Technology stack
 
-### What I'm building toward
+**Frontend** — React · Next.js · Vue · TypeScript · JavaScript · Tailwind CSS
 
-- **Better systems:** clear API contracts, authorization boundaries, predictable data flows.
-- **Better experiences:** useful interfaces that are straightforward to navigate.
-- **Better engineering habits:** small changes, meaningful tests, and deployment-aware decisions.
+**Backend** — ASP.NET Core · C# · Laravel · PHP · Node.js · REST APIs
+
+**Mobile** — React Native · Expo · Flutter
+
+**Database** — PostgreSQL · MySQL · Supabase · Prisma · Entity Framework Core
+
+**Development** — Git · GitHub Actions · Docker · Postman
+
+## What I'm exploring
+
+- Application architecture, authentication, and role-based access.
+- AI-assisted learning tools and Arabic text recognition.
+- Reliable APIs, real-time workflows, and better deployment practices.
 
 ---
 
-<p align="center">
-  <strong>Have an interesting problem to solve?</strong><br />
-  <a href="https://github.com/syberke/BERKE_PORTOFOLIO">Take a look at my work</a> · <a href="https://github.com/syberke">Connect on GitHub</a>
-</p>
+<sub>Selected public projects only. Ongoing and private work is not listed here.</sub>
